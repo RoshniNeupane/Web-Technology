@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="movies.xsl"?>
+
+<movies>
+
+<movie>
+<name>Under the Hawthrone tree</name>
+<genre>Revolution</genre>
+<released_date>2010</released_date>
+</movie>
+<movie>
+<name>The Conjuring</name>
+<genre>Horror</genre>
+<released_date>2008</released_date>
+</movie>
+
+</movies>

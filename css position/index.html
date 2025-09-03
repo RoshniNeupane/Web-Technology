@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         .border-styling{
+            border:2px solid rgb(178, 48, 203);
+            margin-bottom:1rem;
+            padding:.3rem ;
+         }
+         .parent{
+            background-color: blueviolet;
+            height: 200vh;
+            color: white;
+            padding: .5rem;
+         }
+         .child1{
+            background-color: black;
+            box-shadow: inset;
+         }
+         .child2{
+            background:linear-gradient(skyblue,beige,yellow);
+            position: sticky;
+            top: 6rem;
+            left: 7rem;
+            color: black;
+         }
+    </style>
+</head>
+<body>
+    <!-- 
+        positions 
+     1.Static(default)-top,left,right,bottom doesnt take any effect
+    2.Relative-defines element position with relative to its normal document flow.
+    3.Absolute-position an element in a document with relative to its near ansester whose position are relative ,absolute,fixed,sticky except static.
+    4.fixed- relative to viewport
+    5.Sticky-hybrid,acts like relative when scrolled to specified position then acts like fixed 
+-->
+<div class="parent ">
+    <div class="child1 border-styling">
+        Child-1
+    </div>
+    <div class="child2 border-styling">
+        Child-2
+    </div>
+    <div class="child3 border-styling">
+        Child-3
+    </div>
+</div>
+</body>
+</html>
